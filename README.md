@@ -28,7 +28,7 @@ To run or build the app, ensure you have [Flutter installed](https://docs.flutte
 
 1. **Clone the repository:**
    ```sh
-   git clone <your-repo-url>
+   git clone https://github.com/Isnip/Activity4_Andrada
    cd act_04
    ```
 
@@ -98,13 +98,6 @@ To run or build the app, ensure you have [Flutter installed](https://docs.flutte
   - macOS: [`macos/`](macos/)
   - Windows: [`windows/`](windows/)
   - Web: [`web/`](web/)
-
-## Testing
-
-Run all tests with:
-```sh
-flutter test
-```
 
 ## Resources
 
