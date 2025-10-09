@@ -1,4 +1,4 @@
-# act_04
+# act_03
 
 A cross-platform Flutter project.
 
@@ -29,7 +29,7 @@ To run or build the app, ensure you have [Flutter installed](https://docs.flutte
 1. **Clone the repository:**
    ```sh
    git clone https://github.com/Isnip/Activity4_Andrada
-   cd act_04
+   cd act_03
    ```
 
 2. **Install dependencies:**
