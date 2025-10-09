@@ -28,7 +28,7 @@ To run or build the app, ensure you have [Flutter installed](https://docs.flutte
 
 1. **Clone the repository:**
    ```sh
-   git clone https://github.com/Isnip/Activity4_Andrada
+   git clone https://github.com/Isnip/Activity3_Andrada/tree/main
    cd act_03
    ```
 
